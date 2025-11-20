@@ -1,5 +1,5 @@
 
-**What Is AWS IAM — In Simple Terms?**
+**What Is AWS IAM (Identity Access Management) — In Simple Terms?**
 
 AWS IAM is the security guard of your AWS account.
 It decides:
